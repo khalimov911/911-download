@@ -17,7 +17,10 @@
 <meta property="og:url" content="https://kassa911.com/">
 <meta property="og:title" content="Car wash — касса автомойки в телефоне">
 <meta property="og:description" content="Госномер, услуги, мойщик, оплата — за четыре касания. Бонусные карты, процент мойщикам, прибыль. Без интернета. 15 дней бесплатно.">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://kassa911.com/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context": "https:\/\/schema.org", "@type": "SoftwareApplication", "name": "Car wash", "applicationCategory": "BusinessApplication", "operatingSystem": "Android", "inLanguage": "ru", "description": "Касса для автомойки в телефоне: госномер, услуги, мойщик, оплата, бонусные карты, процент мойщикам, прибыль. Без интернета.", "url": "https://kassa911.com/", "offers": {"@type": "Offer", "price": "999", "priceCurrency": "TJS", "description": "Лицензия на год для одной автомойки (скидка, было 1200), 15 дней бесплатно"}}</script>
 <script>(function(){var l=null;try{l=localStorage.getItem('cw-lang')}catch(e){}if(/^#(tj|tg)$/i.test(location.hash))l='tg';var r=document.documentElement;if(l==='tg'){r.lang='tg';r.classList.add('tgw')}var t=Date.now(),n=t>=Date.UTC(2026,10,30,19)&&t<Date.UTC(2027,0,10,19);if(/^#ny$/i.test(location.hash))n=true;if(/^#nony$/i.test(location.hash))n=false;if(n)r.classList.add('ny')})();</script>
 <style>
@@ -1528,7 +1531,7 @@ html[lang=tg] .pp-ru{display:block}
   // счётчик посещений: первый заход браузера за сутки — +1, иначе только показать; нет ответа — не показываем
   (() => {
     const box = $('#visits'), nEl = $('#visitsN');
-    const VISITS_ON = false; // включить, когда сервер начнёт считать /visits (просьба в docs/sessions/server.md)
+    const VISITS_ON = true;  // включить, когда сервер начнёт считать /visits (просьба в docs/sessions/server.md)
     if (!VISITS_ON || !box || !nEl || !window.fetch) return;
     let hit = true;
     try { const d = new Date().toISOString().slice(0, 10); if (localStorage.getItem('cw-visit') === d) hit = false; else localStorage.setItem('cw-visit', d); } catch (e) { /* без хранилища — просто засчитать */ }
